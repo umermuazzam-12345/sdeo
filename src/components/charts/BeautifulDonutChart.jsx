@@ -1,10 +1,7 @@
 // components/charts/BeautifulDonutChart.jsx
-import React from "react";
 import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer } from "recharts";
 
-const COLORS = ["#2D7DD2", "#4CAF50", "#F8B400", "#E63946", "#6A4C93"];
-
-export default function BeautifulDonutChart({ data = donutData }) {
+export default function BeautifulDonutChart({ data = [] }) {
   const COLORS = ["#10b981", "#ef4444", "#2D7DD2", "#F8B400", "#6A4C93"]; // Green/Red for utilization
 
   return (

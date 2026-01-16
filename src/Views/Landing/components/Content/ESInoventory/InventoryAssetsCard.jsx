@@ -1,4 +1,3 @@
-import React from "react";
 import { Typography, Paper, Box, Divider } from "@mui/material";
 
 // ✅ Import your custom icons

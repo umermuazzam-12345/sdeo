@@ -1,5 +1,4 @@
-import React from "react";
-import { CardContent, Typography, Box,Paper, Chip } from "@mui/material";
+import { Typography, Box, Chip } from "@mui/material";
 
 const alerts = [
   { id: 1, label: "Excessive Budget  Utilizations", count: 8, severity: "warning" },

@@ -1,7 +1,7 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { FaRegBell } from "react-icons/fa6";
 import { IoPersonOutline } from "react-icons/io5";
-import { MdLogout, MdSettings } from "react-icons/md";
+import { MdLogout } from "react-icons/md";
 
 const Header = ({ pageTitle = "PUNJAB ENFORCEMENT & REGULATORY AUTHORITY" }) => {
   const [showProfileMenu, setShowProfileMenu] = useState(false);
@@ -40,10 +40,6 @@ const Header = ({ pageTitle = "PUNJAB ENFORCEMENT & REGULATORY AUTHORITY" }) => 
           {showProfileMenu && (
             <div className="absolute right-0 mt-2 w-48 bg-white rounded-xl shadow-lg border border-gray-200 z-50">
               <ul className="flex flex-col p-2 space-y-2">
-                <li className="flex items-center px-4 py-2 hover:bg-gray-100 rounded-lg cursor-pointer">
-                  <MdSettings className="mr-2 text-lg text-gray-600" />
-                  Settings
-                </li>
                 <li className="flex items-center px-4 py-2 hover:bg-gray-100 rounded-lg cursor-pointer">
                   <MdLogout className="mr-2 text-lg text-gray-600" />
                   Logout

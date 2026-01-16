@@ -1,13 +1,12 @@
-import React from "react";
-import { Typography, Box, Paper } from "@mui/material";
+import { Typography, Box } from "@mui/material";
 import Rating from "@mui/material/Rating";
 
 // ✅ Full dataset with scores
 
-export default function TopStationsTable({ data = topStations }) {
-  const rows = Array.isArray(data) && data.length ? data : topStations;
+export default function TopStationsTable({ data = [] }) {
+  const rows = Array.isArray(data) ? data : [];
 
-  const maxScore = Math.max(...rows.map((r) => r.score || 0), 100);
+  const maxScore = rows.length > 0 ? Math.max(...rows.map((r) => r.score || 0), 100) : 100;
 
   // Convert score (0..maxScore) to a 0..5 integer rating
   const scoreToRating = (score) => {

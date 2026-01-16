@@ -1,5 +1,4 @@
 // Compact SummaryCard that accepts sx and a compact flag
-import React from "react";
 import { Paper, Typography } from "@mui/material";
 
 function SummaryCard({ title, value, color = "#111827", compact = false, sx = {} }) {

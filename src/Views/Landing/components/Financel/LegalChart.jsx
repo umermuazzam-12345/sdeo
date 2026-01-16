@@ -1,4 +1,3 @@
-import React from "react";
 import {
   LineChart,
   Line,
@@ -9,7 +8,6 @@ import {
   Legend,
 } from "recharts";
 import { Typography } from "@mui/material";
-import { Box } from "lucide-react";
 
 const personnelTrend = [
   { month: "Jan", utilized: 85, nonUtilized: 15, performance: 78 },

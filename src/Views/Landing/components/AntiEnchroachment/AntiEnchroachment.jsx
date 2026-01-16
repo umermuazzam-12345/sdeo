@@ -113,7 +113,6 @@
 // }
 
 
-import React from "react";
 import {
   BarChart,
   Bar,
@@ -124,7 +123,6 @@ import {
   PieChart,
   Pie,
   Cell,
-  Legend,
 } from "recharts";
 import { Box, Typography, Paper } from "@mui/material";
 

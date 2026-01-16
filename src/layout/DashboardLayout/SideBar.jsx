@@ -1,17 +1,13 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import {
-    MdDashboard,
     MdBarChart,
     MdCalendarToday,
-    MdSettings,
     MdLogout,
     MdKeyboardArrowDown,
     MdKeyboardArrowUp,
     MdOutlineDashboard,
 } from 'react-icons/md';
-import { FaConnectdevelop } from 'react-icons/fa6';
-import { PiShareNetworkThin } from 'react-icons/pi';
 
 const SideBar = ({ collapsed }) => {
     const navigate = useNavigate();
@@ -22,25 +18,10 @@ const SideBar = ({ collapsed }) => {
 
     const menuItems = [
         { name: 'Executive ViewPoint', icon: MdOutlineDashboard, path: '/' },
-        { name: 'Fields Staff Development', icon: FaConnectdevelop, path: '/chatbot-builder' },
         { name: 'Activity Management', icon: MdBarChart, path: '#' },
         { name: 'ES Inventory & Assets', icon: MdCalendarToday, path: '#' },
-
-        {
-            name: 'HRMIS Viewpoint',
-            icon: PiShareNetworkThin,
-            path: '/connected-account',
-            // submenus: [
-            //     { name: 'Facebook', path: '/connected-account/facebook' },
-            //     { name: 'Instagram', path: '/connected-account/instagram' },
-            //     { name: 'Google My Business', path: '/connected-account/gmb' },
-            // ],
-        },
-
         { name: 'Finance & Procurement', icon: MdBarChart, path: '#' },
         { name: 'Document Archives', icon: MdCalendarToday, path: '#' },
-
-        { name: 'Settings', icon: MdSettings, path: '/settings' },
     ];
 
     useEffect(() => {
