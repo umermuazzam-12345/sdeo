@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import url('https://unpkg.com/leaflet/dist/leaflet.css');
+
+/* Import fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Montserrat:wght@400;700&family=IBM+Plex+Sans:wght@400;700&display=swap');
+
+@theme {
+  --text-primary: 79px;
+  --color-primarycolor: #0d6dbf;
+  --color-secondarycolor: #01c0eb;
+
+  /* Custom font families */
+  --font-barlow: 'Barlow', sans-serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-plex: 'IBM Plex Sans', sans-serif;
+}
+svg {
+  shape-rendering: crispEdges;
+  text-rendering: geometricPrecision;
+}
