@@ -3,7 +3,7 @@ import Layout from "./layout/DashboardLayout/Layout";
 import ExecutiveDashboard from "./Views/Landing/components/Content/Dashboard/ExecutiveDashboard";
 import StationsDashboard from "./Views/Landing/components/Content/StationsDashboard/StationsDashboard";
 import HRDashboard from "./Views/Landing/components/Content/HRDashboard/HRDashboard";
-import FIRDashboard from "./Views/Landing/components/Content/firdashboard/FIRDashboard";
+import FIRDashboard from "./Views/Landing/components/Content/FIRDashboard/FIRDashboard";
 import ForceReqDashboard from "./Views/Landing/components/Content/ForceReqDashboard/ForceReqDashboard";
 import InventoryDashboard from "./Views/Landing/components/Content/InventoryDashboard/InventoryDashboard";
 import FinancialDashboard from "./Views/Landing/components/Content/FinancialDashboard/FinancialDashboard";

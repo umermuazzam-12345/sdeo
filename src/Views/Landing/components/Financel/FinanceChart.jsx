@@ -1,8 +1,5 @@
 
-import React, { useMemo } from "react";
 import {
-  LineChart,
-  Line,
   XAxis,
   YAxis,
   Tooltip,
@@ -10,7 +7,6 @@ import {
   BarChart,
   Bar,
   Cell,
-  Legend,
 } from "recharts";
 import { Typography, Box, Paper } from "@mui/material";
 

@@ -1,43 +1,27 @@
 
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate } from "react-router-dom";
 import KPICard from '../../../../../components/KPICard/KPICard';
-import DualLineChart from '../../../../../components/charts/DualLineChart';
-import FunnelChart from '../../../../../components/charts/FunnelChart';
-import DonutChart from '../../../../../components/charts/DonutChart';
 import TopStationsTable from '../../../../../components/Tables/TopStationsTable';
 import AlertsList from '../../../../../components/Alert/AlertsList';
 import MapCard from '../../../../../components/KPICard/MapCard';
 import SalesOverTime from '../../../../../components/charts/SalesOverTime';
-import SalesVsRefunds from '../../../../../components/charts/SalesVsRefunds';
 import {
-  lineSeries,
-  funnelStages,
-  attendance,
   topStations,
   alerts,
 } from '../../../../../mocks/dashboardData';
-import { Box, Typography, Card } from "@mui/material"
-import FieldStaffDevelopmenet from '../../FieldStaffDevelopmenet/FieldStaffDevelopmenet';
 import FieldStaffDeploymentCard from '../../FieldStaffDevelopmenet/FieldStaffDeploymentCard';
 import InventoryAssetsCard from '../ESInoventory/InventoryAssetsCard';
-import ChartCard from '../../../../../components/charts/ChartCard';
-import BeautifulLineChart from '../../../../../components/charts/BeautifulLineChart';
-import BeautifulBarChart from '../../../../../components/charts/BeautifulBarChart';
-import BeautifulDonutChart from '../../../../../components/charts/BeautifulDonutChart';
-import HRMISChart from '../../HRMS/HRMISChart.JSX';
+import HRMISChart from '../../HRMS/HRMISChart';
 import FinanceChart from '../../Financel/FinanceChart';
 import ActivityChart from '../../ActivityManagment/ActivityChart';
-import LegalChart from '../../Financel/LegalChart';
 import Loader from '../../../../../components/loader/Loader';
-import ChallanChart from '../../ActivityManagment/ChallanFir';
-import FIRChart from '../../ActivityManagment/FirChart';
 import ChallanFir from '../../ActivityManagment/ChallanFir';
 import { PriceCommmunity } from '../../PriceCommmunity/PriceCommmunity';
 import AntiEnchroachment from '../../AntiEnchroachment/AntiEnchroachment';
 import Evication from '../../Evication/Evication';
-import ChallanAmount from '../../challanFir/challanAmount';
-import EnforcementInspection from '../../enforcementInspection/enforcementInspection';
+import ChallanAmount from '../../challanFir/ChallanAmount';
+import EnforcementInspection from '../../enforcementInspection/EnforcementInspection';
 const kpisData = [
   { id: 1, label: "Home", value: '', type: "FR", url: "force_requisitions" },
   { id: 2, label: "Force Requisition", value: 373, type: "stations", url: "stations" },

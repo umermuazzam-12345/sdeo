@@ -1,5 +1,4 @@
 import { Typography, useMediaQuery, useTheme } from "@mui/material";
-import React from "react";
 
 const Heading = ({ children, clr = "#fff", ...props }) => {
   const theme = useTheme();

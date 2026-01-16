@@ -14,14 +14,14 @@ const adminReducer = (state=initialState, action) => {
                 token: action.payload.data.access_token,
                 isAuthenticated: true
             };
-        };
+        }
         case 'LOGOUT_SUUCCESS' : {
             localStorage.removeItem('token')
             return {
                 token: null,
                 isAuthenticated: false,
               };
-        };
+        }
         default :  return state
         
     }

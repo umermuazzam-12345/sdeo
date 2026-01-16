@@ -1,6 +1,5 @@
 import { Box, Button, Card, Stack, Typography, styled } from "@mui/material";
 import { Link } from "react-router-dom";
-import React from "react";
 const StyledRoot = styled(Card)(({ theme }) => ({
   height: "100vh",
   display: "flex",
@@ -46,7 +45,7 @@ const ErrorPage = () => {
           </div>
           <Typography sx={{ fontWeight: "bold" }}>
             {" "}
-            We're sorry. the page you requested could not be found at the moment{" "}
+            We&apos;re sorry. the page you requested could not be found at the moment{" "}
           </Typography>
           <div style={{ display: "flex", justifyContent: "center" }}>
             <Styledbtn variant="contained" component={Link} href="/">

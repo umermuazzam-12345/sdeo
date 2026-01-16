@@ -1,4 +1,4 @@
-import React, {Component} from "react";
+import {Component} from "react";
 import ErrorPage from './components/ErrorPage'
 import { Box } from "@mui/material";
 
@@ -24,7 +24,7 @@ class ErrorBoundary extends Component {
         return (
             <Box
             >
-                {this.state.hasError ? <>"<ErrorPage /> </> : this.props.children}
+                {this.state.hasError ? <><ErrorPage /> </> : this.props.children}
                 
                  {console.log(this.state.hasError)}
             </Box>
